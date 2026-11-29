@@ -1,0 +1,9 @@
+# macOS system files
+.DS_Store
+Icon?
+
+# Copyrighted textbook — do not share
+**/Reference Book*.pdf
+
+# Older duplicate PPT copies
+Soft Computing - duplicates (safe to delete)/
